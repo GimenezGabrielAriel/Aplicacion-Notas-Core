@@ -1,0 +1,14 @@
+#root {
+  width: 100%;
+  height: 100vh;
+  text-align: center;
+  background-color: rgb(216, 216, 216);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.input-group-text{
+  margin-bottom: 1rem;
+}
